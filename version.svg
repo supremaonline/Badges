@@ -1,0 +1,20 @@
+<svg width="134.4" height="20" viewBox="0 0 1344 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Current Version: none">
+  <title>Current Version: none</title>
+  <linearGradient id="PSTDe" x2="0" y2="100%">
+    <stop offset="0" stop-opacity=".1" stop-color="#EEE"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <mask id="HTHYQ"><rect width="1344" height="200" rx="30" fill="#FFF"/></mask>
+  <g mask="url(#HTHYQ)">
+    <rect width="971" height="200" fill="#555"/>
+    <rect width="373" height="200" fill="#3C1" x="971"/>
+    <rect width="1344" height="200" fill="url(#PSTDe)"/>
+  </g>
+  <g aria-hidden="true" text-anchor="start" font-family="Verdana,DejaVu Sans,sans-serif" font-size="110">
+    <text x="60" y="148" textLength="871" fill="#000" opacity="0.25">Current Version</text>
+    <text x="50" y="138" textLength="871" fill="#fff">Current Version</text>
+    <text x="1026" y="148" textLength="273" fill="#000" opacity="0.25">none</text>
+    <text x="1016" y="138" textLength="273" fill="#fff">none</text>
+  </g>
+  
+</svg>
